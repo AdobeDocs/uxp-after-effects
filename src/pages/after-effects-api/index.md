@@ -24,7 +24,8 @@ Load the After Effects host module to access the application API. For example,
 group related changes into one undo step:
 
 ```javascript
-const app = require("aftereffects");
+const aftereffects = require("aftereffects");
+const app = aftereffects.app;
 
 app.beginUndoGroup("Update composition");
 
