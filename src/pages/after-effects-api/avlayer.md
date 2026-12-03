@@ -19,6 +19,16 @@ keywords:
 
 # AVLayer  
 
+## Access an AVLayer
+
+With a composition as the first project item and an audio or video layer as its first layer:
+
+```javascript
+const app = require("aftereffects").app;
+const comp = app.project.item(1);
+const layer = comp.layer(1);
+```
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |

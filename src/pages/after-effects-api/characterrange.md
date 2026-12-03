@@ -1,7 +1,7 @@
 ---
 id: "characterrange"
 title: CharacterRange
-description: "Represents a range of characters within a Text layer's source text, used to read and set character-level text styling."
+description: "Represents a range of characters within a text layer's source text, used to read and set character-level text styling."
 sidebar_label: "CharacterRange"
 repo: "uxp-aftereffects"
 product: "aftereffects"
@@ -19,6 +19,17 @@ keywords:
 ---
 
 # CharacterRange  
+
+## Access a CharacterRange
+
+With a composition as the first project item and a text layer as its first layer, obtain a range from its source text:
+
+```javascript
+const app = require("aftereffects").app;
+const layer = app.project.item(1).layer(1);
+const text = layer.property("Source Text").value;
+const characters = text.characterRange(0, -1);
+```
 
 ## Properties
 
