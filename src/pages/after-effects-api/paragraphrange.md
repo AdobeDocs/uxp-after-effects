@@ -20,6 +20,17 @@ keywords:
 
 # ParagraphRange  
 
+## Access a ParagraphRange
+
+With a composition as the first project item and a text layer containing at least two paragraphs as its first layer:
+
+```javascript
+const app = require("aftereffects").app;
+const layer = app.project.item(1).layer(1);
+const text = layer.property("Source Text").value;
+const paragraph = text.paragraphRange(1);
+```
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |

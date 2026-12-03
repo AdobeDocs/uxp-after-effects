@@ -20,6 +20,16 @@ keywords:
 
 # MarkerValue  
 
+## Access a MarkerValue
+
+With a composition as the first project item and a marker on its first layer, read the first marker's value:
+
+```javascript
+const app = require("aftereffects").app;
+const layer = app.project.item(1).layer(1);
+const marker = layer.property("Marker").keyValue(1);
+```
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |
