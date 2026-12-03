@@ -19,6 +19,15 @@ keywords:
 
 # Preferences  
 
+## Access preferences
+
+Get the application preferences from the application object:
+
+```javascript
+const app = require("aftereffects").app;
+const preferences = app.preferences;
+```
+
 
 ## Instance Methods
 

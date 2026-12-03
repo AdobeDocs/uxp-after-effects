@@ -19,6 +19,16 @@ keywords:
 
 # PropertyGroup  
 
+## Access a PropertyGroup
+
+With a composition as the first project item, access the Transform group of its first layer:
+
+```javascript
+const app = require("aftereffects").app;
+const layer = app.project.item(1).layer(1);
+const transform = layer.transform;
+```
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |

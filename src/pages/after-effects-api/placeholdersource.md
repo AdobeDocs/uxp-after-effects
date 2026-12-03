@@ -20,6 +20,16 @@ keywords:
 
 # PlaceholderSource  
 
+## Access a PlaceholderSource
+
+If the first project item is placeholder footage, its `mainSource` is a PlaceholderSource:
+
+```javascript
+const app = require("aftereffects").app;
+const footage = app.project.item(1);
+const source = footage.mainSource;
+```
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |

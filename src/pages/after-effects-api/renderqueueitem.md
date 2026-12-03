@@ -20,6 +20,16 @@ keywords:
 
 # RenderQueueItem  
 
+## Access a RenderQueueItem
+
+With at least one item in the render queue, access the first item by its 1-based index:
+
+```javascript
+const app = require("aftereffects").app;
+const renderQueue = app.project.renderQueue;
+const queueItem = renderQueue.item(1);
+```
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |

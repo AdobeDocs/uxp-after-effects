@@ -20,6 +20,32 @@ keywords:
 
 # RenderQueue  
 
+## Access the render queue
+
+The `aftereffects` module exposes the application through its `app` property.
+The application's `project` property provides the current [Project](project.md),
+whose `renderQueue` property provides its RenderQueue object. Call instance
+methods on that object, rather than on the module itself.
+
+For example, to send queued render items to Adobe Media Encoder (AME), first
+ensure that the After Effects render queue contains queued items. This example
+checks `canQueueInAME` before sending them:
+
+```javascript
+const aftereffects = require("aftereffects");
+const rq = aftereffects.app.project.renderQueue;
+
+if (rq.canQueueInAME) {
+  rq.queueInAME(false);
+} else {
+  console.log("No render queue items are queued for AME.");
+}
+```
+
+Passing `false` queues the items in AME without starting its queue immediately;
+passing `true` also starts processing the AME queue. To add a composition to
+the After Effects render queue, see [RQItemCollection.add](rqitemcollection.md#add).
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |
