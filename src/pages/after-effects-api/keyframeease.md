@@ -20,6 +20,17 @@ keywords:
 
 # KeyframeEase  
 
+## Access a KeyframeEase
+
+An animated property's `keyInTemporalEase()` method returns an array of KeyframeEase objects. For example, with a composition as the first project item, a layer whose X Position is separated as its first layer, and a keyframe on that property:
+
+```javascript
+const app = require("aftereffects").app;
+const layer = app.project.item(1).layer(1);
+const position = layer.transform("X Position");
+const ease = position.keyInTemporalEase(1)[0];
+```
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |

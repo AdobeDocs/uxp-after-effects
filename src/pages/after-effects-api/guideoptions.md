@@ -20,6 +20,15 @@ keywords:
 
 # GuideOptions  
 
+## Create GuideOptions
+
+Create a GuideOptions object using the host module:
+
+```javascript
+const aftereffects = require("aftereffects");
+const options = new aftereffects.GuideOptions();
+```
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |
