@@ -20,6 +20,18 @@ keywords:
 
 # ViewOptions  
 
+## Access ViewOptions
+
+With a viewer open and focused, access the display options of its first view:
+
+```javascript
+const app = require("aftereffects").app;
+const viewer = app.activeViewer;
+const options = viewer.views[0].options;
+```
+
+`app.activeViewer` is `null` when no viewer is open.
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |

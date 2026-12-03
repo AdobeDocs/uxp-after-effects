@@ -19,6 +19,16 @@ keywords:
 
 # ThreeDModelLayer  
 
+## Access a ThreeDModelLayer
+
+With a composition as the first project item and a 3D model layer as its first layer:
+
+```javascript
+const app = require("aftereffects").app;
+const comp = app.project.item(1);
+const modelLayer = comp.layer(1);
+```
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |

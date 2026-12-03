@@ -19,6 +19,16 @@ keywords:
 
 # TextLayer  
 
+## Access a TextLayer
+
+Create a text layer in the first project item, which must be a composition:
+
+```javascript
+const app = require("aftereffects").app;
+const comp = app.project.item(1);
+const textLayer = comp.layers.addText("Hello");
+```
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |
