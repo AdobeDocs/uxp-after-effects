@@ -20,6 +20,15 @@ keywords:
 
 # ItemCollection  
 
+## Access the ItemCollection
+
+Get the current project's items from `app.project.items`:
+
+```javascript
+const app = require("aftereffects").app;
+const items = app.project.items;
+```
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |

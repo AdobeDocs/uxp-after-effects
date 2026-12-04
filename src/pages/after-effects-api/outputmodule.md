@@ -20,6 +20,16 @@ keywords:
 
 # OutputModule  
 
+## Access an OutputModule
+
+With at least one item in the render queue, access its first output module:
+
+```javascript
+const app = require("aftereffects").app;
+const queueItem = app.project.renderQueue.item(1);
+const outputModule = queueItem.outputModule(1);
+```
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |

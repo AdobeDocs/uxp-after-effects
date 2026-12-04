@@ -20,6 +20,17 @@ keywords:
 
 # RQItemCollection  
 
+## Access an RQItemCollection
+
+Represents the collection of queued items in the render queue:
+
+```javascript
+const app = require("aftereffects").app;
+const items = app.project.renderQueue.items;
+```
+
+Use `items.add(comp)` to add a composition to the queue.
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |

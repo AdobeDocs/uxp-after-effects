@@ -20,6 +20,16 @@ keywords:
 
 # FileSource  
 
+## Access a FileSource
+
+If the first project item is footage imported from a file, its `mainSource` is a FileSource:
+
+```javascript
+const app = require("aftereffects").app;
+const footage = app.project.item(1);
+const source = footage.mainSource;
+```
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |

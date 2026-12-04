@@ -20,6 +20,16 @@ keywords:
 
 # SolidSource  
 
+## Access a SolidSource
+
+If the first project item is solid footage, its `mainSource` is a SolidSource:
+
+```javascript
+const app = require("aftereffects").app;
+const footage = app.project.item(1);
+const source = footage.mainSource;
+```
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |

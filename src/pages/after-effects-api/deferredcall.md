@@ -1,7 +1,7 @@
 ---
 id: "deferredcall"
 title: DeferredCall
-description: "Represents an asynchronous call to a function, deferred until the current script call stack has cleared."
+description: "Represents an asynchronous call to a function, deferred until the current script call stack has cleared or for a specific amount of time."
 sidebar_label: "DeferredCall"
 repo: "uxp-aftereffects"
 product: "aftereffects"
@@ -19,6 +19,17 @@ keywords:
 ---
 
 # DeferredCall  
+
+## Access a DeferredCall
+
+Some methods return a DeferredCall to track work that completes asynchronously. For example, with a composition as the first project item, provide a writable absolute PNG path and a time within the composition:
+
+```javascript
+const app = require("aftereffects").app;
+const comp = app.project.item(1);
+const pngPath = "/path/to/frame.png";
+const call = comp.saveFrameToPng(0, pngPath);
+```
 
 ## Properties
 

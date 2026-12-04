@@ -20,6 +20,16 @@ keywords:
 
 # MaskPropertyGroup  
 
+## Access a MaskPropertyGroup
+
+With a composition as the first project item and a mask on its first layer:
+
+```javascript
+const app = require("aftereffects").app;
+const layer = app.project.item(1).layer(1);
+const mask = layer.mask(1);
+```
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |

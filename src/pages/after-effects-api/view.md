@@ -20,6 +20,18 @@ keywords:
 
 # View  
 
+## Access a View
+
+With a viewer open and focused, access its first view:
+
+```javascript
+const app = require("aftereffects").app;
+const viewer = app.activeViewer;
+const view = viewer.views[0];
+```
+
+`app.activeViewer` is `null` when no viewer is open.
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |

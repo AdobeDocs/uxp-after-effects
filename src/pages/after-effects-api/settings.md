@@ -20,6 +20,15 @@ keywords:
 
 # Settings  
 
+## Access settings
+
+Get the application settings from the application object:
+
+```javascript
+const app = require("aftereffects").app;
+const settings = app.settings;
+```
+
 
 ## Instance Methods
 

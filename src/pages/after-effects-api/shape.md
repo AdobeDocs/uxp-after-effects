@@ -20,6 +20,16 @@ keywords:
 
 # Shape  
 
+## Access a Shape
+
+With a composition as the first project item and a mask on its first layer, read the mask path's value:
+
+```javascript
+const app = require("aftereffects").app;
+const layer = app.project.item(1).layer(1);
+const shape = layer.mask(1).maskPath.value;
+```
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |

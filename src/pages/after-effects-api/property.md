@@ -20,6 +20,16 @@ keywords:
 
 # Property  
 
+## Access a Property
+
+With a composition as the first project item and a layer with separated position dimensions as its first layer, access its X Position property:
+
+```javascript
+const app = require("aftereffects").app;
+const layer = app.project.item(1).layer(1);
+const position = layer.transform("X Position");
+```
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |

@@ -19,6 +19,16 @@ keywords:
 
 # ShapeLayer  
 
+## Access a ShapeLayer
+
+Create a shape layer in the first project item, which in this example is a composition:
+
+```javascript
+const app = require("aftereffects").app;
+const comp = app.project.item(1);
+const shapeLayer = comp.layers.addShape();
+```
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |

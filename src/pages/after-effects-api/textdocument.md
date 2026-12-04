@@ -20,6 +20,19 @@ keywords:
 
 # TextDocument  
 
+## Access a TextDocument
+
+With a composition as the first project item and a text layer as its first layer, read the layer's source text:
+
+```javascript
+const app = require("aftereffects").app;
+const layer = app.project.item(1).layer(1);
+const sourceText = layer.property("Source Text");
+const text = sourceText.value;
+```
+
+After modifying `text`, use `sourceText.setValue(text)` to apply the changes to the layer.
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |

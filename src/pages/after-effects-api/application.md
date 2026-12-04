@@ -20,6 +20,15 @@ keywords:
 
 # Application  
 
+## Access the application
+
+Get the application object from the `aftereffects` host module:
+
+```javascript
+const aftereffects = require("aftereffects");
+const app = aftereffects.app;
+```
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |

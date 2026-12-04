@@ -20,6 +20,15 @@ keywords:
 
 # FootageItem  
 
+## Access a FootageItem
+
+If the first project item is footage, access it by its 1-based index:
+
+```javascript
+const app = require("aftereffects").app;
+const footage = app.project.item(1);
+```
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |

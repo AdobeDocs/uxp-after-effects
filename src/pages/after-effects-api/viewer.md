@@ -20,6 +20,17 @@ keywords:
 
 # Viewer  
 
+## Access a Viewer
+
+Get the active viewer from the application object:
+
+```javascript
+const app = require("aftereffects").app;
+const viewer = app.activeViewer;
+```
+
+`viewer` is `null` when no viewer is open.
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |
