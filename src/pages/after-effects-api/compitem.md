@@ -1,7 +1,7 @@
 ---
 id: "compitem"
 title: CompItem
-description: "Represents a composition item within a project, used to access and modify composition settings and layers."
+description: "Represents a composition item within a project, can be used to access and modify composition settings and layers."
 sidebar_label: "CompItem"
 repo: "uxp-aftereffects"
 product: "aftereffects"
@@ -19,6 +19,17 @@ keywords:
 ---
 
 # CompItem  
+
+## Access a CompItem
+
+If the first project item is a composition, access it by its 1-based index:
+
+```javascript
+const app = require("aftereffects").app;
+const comp = app.project.item(1);
+```
+
+You can also create a composition using [ItemCollection](itemcollection.md).
 
 ## Properties
 

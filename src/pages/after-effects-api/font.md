@@ -20,6 +20,15 @@ keywords:
 
 # Font  
 
+## Access a Font
+
+Access a font through the application's [Fonts](fonts.md) collection. This example requires at least one font family with a font:
+
+```javascript
+const app = require("aftereffects").app;
+const font = app.fonts.allFonts[0][0];
+```
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |

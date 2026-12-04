@@ -20,6 +20,16 @@ keywords:
 
 # OMCollection  
 
+## Access an OMCollection
+
+With at least one item in the render queue, access its output modules:
+
+```javascript
+const app = require("aftereffects").app;
+const queueItem = app.project.renderQueue.item(1);
+const outputModules = queueItem.outputModules;
+```
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |

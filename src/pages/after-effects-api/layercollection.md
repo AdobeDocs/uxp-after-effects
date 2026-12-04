@@ -19,6 +19,16 @@ keywords:
 
 # LayerCollection  
 
+## Access a LayerCollection
+
+With a composition as the first project item, access its layers:
+
+```javascript
+const app = require("aftereffects").app;
+const comp = app.project.item(1);
+const layers = comp.layers;
+```
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |

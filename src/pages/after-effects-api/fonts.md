@@ -20,6 +20,15 @@ keywords:
 
 # Fonts  
 
+## Access Fonts
+
+Get the font collection from the application object:
+
+```javascript
+const app = require("aftereffects").app;
+const fonts = app.fonts;
+```
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |

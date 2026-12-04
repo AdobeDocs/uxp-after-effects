@@ -19,6 +19,16 @@ keywords:
 
 # ParametricMeshLayer  
 
+## Access a ParametricMeshLayer
+
+Create a cube mesh in the first project item, which must be a composition:
+
+```javascript
+const aftereffects = require("aftereffects");
+const comp = aftereffects.app.project.item(1);
+const mesh = comp.layers.addParametricMesh("My Cube", aftereffects.ParametricMeshType.CUBE);
+```
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |

@@ -19,6 +19,15 @@ keywords:
 
 # Project  
 
+## Access the project
+
+Get the current project from the application object, always available:
+
+```javascript
+const aftereffects = require("aftereffects");
+const project = aftereffects.app.project;
+```
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |

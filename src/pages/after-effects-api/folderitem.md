@@ -20,6 +20,17 @@ keywords:
 
 # FolderItem  
 
+## Access a FolderItem
+
+If the first project item is a folder, access it by its 1-based index:
+
+```javascript
+const app = require("aftereffects").app;
+const folder = app.project.item(1);
+```
+
+You can also create a folder using [ItemCollection](itemcollection.md).
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |

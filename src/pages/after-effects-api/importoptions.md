@@ -20,6 +20,16 @@ keywords:
 
 # ImportOptions  
 
+## Create ImportOptions
+
+Provide the absolute path of a file to import:
+
+```javascript
+const aftereffects = require("aftereffects");
+const filePath = "/path/to/footage.png";
+const options = new aftereffects.ImportOptions(filePath);
+```
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |

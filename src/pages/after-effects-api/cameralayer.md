@@ -19,6 +19,16 @@ keywords:
 
 # CameraLayer  
 
+## Access a CameraLayer
+
+Create a camera in the first project item, which must be a composition. The second argument to `addCamera()` sets the initial X and Y coordinates of the camera's Point of Interest; its Z coordinate is set to `0`.
+
+```javascript
+const app = require("aftereffects").app;
+const comp = app.project.item(1);
+const camera = comp.layers.addCamera("My Camera", [0, 0]);
+```
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |

@@ -19,6 +19,16 @@ keywords:
 
 # LightLayer  
 
+## Access a LightLayer
+
+Create a light in the first project item, which must be a composition:
+
+```javascript
+const app = require("aftereffects").app;
+const comp = app.project.item(1);
+const light = comp.layers.addLight("My Light", [0, 0]);
+```
+
 ## Properties
 
 | Name | Type | Access | Min Version | Description |
